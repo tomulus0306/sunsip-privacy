@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>Datenschutzerklärung für SunSip</h1>
-<p>Stand: 2. Dezember 2026</p>
+<p>Stand: 18. Dezember 2026</p>
 <p>SunSip hilft dabei, sonnige Cafés, Bars und andere Lokale in der Umgebung zu finden. Diese Erklärung beschreibt, welche Daten die App auf dem Gerät verarbeitet und welche Angaben bei der Nutzung externer Dienste an diese übermittelt werden.</p>
 
 <h2>Verantwortlicher und Kontakt</h2>
@@ -27,7 +27,7 @@
   <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> (Wetter, Höhenmodell und Ortsvorschläge): Für Wetter- und Höhenabfragen werden Koordinaten übermittelt. Bei der Ortssuche wird der eingegebene Suchtext an den Geocoding-Dienst gesendet.</li>
   <li><a href="https://photon.komoot.io">Photon (komoot)</a>: Bei PLZ-artigen Suchanfragen wird der eingegebene Suchtext für Ortsvorschläge an Photon gesendet. Bei Auswahl wird die Zeitzone anhand der Koordinaten über Open-Meteo ermittelt.</li>
   <li><a href="https://aws.amazon.com/privacy/">Amazon Web Services</a> (Geländehöhen): Für die Berechnung des nahen Geländehorizonts werden Höhenkacheln für die Umgebung des Lokals von Amazon S3 abgerufen.</li>
-  <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> und Overpass-Server: SunSip fragt Kartendaten, Lokale, Gebäude und Vegetation für den angezeigten beziehungsweise gesuchten Kartenausschnitt ab. Die jeweilige Suchregion wird an den verwendeten Overpass-Server übermittelt. Bei der Lokalsuche werden der eingegebene Name und die Grenzen des sichtbaren Kartenausschnitts übermittelt.</li>
+  <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> und Overpass-Server: SunSip fragt Kartendaten, Lokale, Spielplätze, Gebäude und Vegetation für den angezeigten beziehungsweise gesuchten Kartenausschnitt ab. Abhängig vom Suchgebiet wird eine regionale Overpass-Instanz von dresel.systems gewählt. Wenn sie nicht erreichbar ist oder keine passenden Daten liefert, wird die Anfrage nacheinander an den globalen Fallback unter maps.mail.ru gesendet. Die jeweilige Suchregion und die Abfrage werden an den verwendeten Server übermittelt; die Anbieter erhalten außerdem technische Verbindungsdaten wie die IP-Adresse deines Geräts. Bei der Lokalsuche werden zusätzlich der eingegebene Name und die Grenzen des sichtbaren Kartenausschnitts übermittelt.</li>
   <li><a href="https://routing.openstreetmap.de/">OSRM-Fußwegerouting</a>: Wenn Routen berechnet werden, werden Startkoordinaten und die Koordinaten der dafür ausgewählten nahegelegenen Lokale an den Routingdienst gesendet.</li>
   <li><a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement">Esri</a> (Satellitenkarten) und OpenStreetMap-Kartenkacheln: Beim Anzeigen der Karte werden die benötigten Kacheln für den sichtbaren Kartenausschnitt geladen.</li>
   <li><a href="https://ko-fi.com/privacy">Ko-fi</a>: Die Ko-fi-Seite wird nur geöffnet, wenn du den Unterstützen-Button antippst. Ab dann gelten die Datenschutzbestimmungen des Anbieters.</li>
@@ -36,7 +36,7 @@
 <p>SunSip betreibt für diese Funktionen keinen eigenen Server und bindet keine Werbe- oder Analyse-SDKs ein. Die genannten Dienste werden für die jeweiligen App-Funktionen verwendet; ihre Anbieter verarbeiten Verbindungs- und Anfragedaten nach ihren eigenen Datenschutzbestimmungen.</p>
 
 <h2>Speicherung auf deinem Gerät</h2>
-<p>Einstellungen wie Sprache, Suchfilter und optionale OpenStreetMap-Anmeldedaten werden lokal in den privaten App-Daten auf deinem Gerät gespeichert. Abgerufene Karten-, Wetter- und OpenStreetMap-Daten werden lokal zwischengespeichert, damit sie schneller verfügbar sind und weniger erneut geladen werden müssen. Der Lokaldaten-Cache wird teilweise automatisch erneuert (zum Beispiel Wetter nach einer Stunde, Lokale nach zwölf Stunden und Gebäudedaten nach dreißig Tagen). Suchtexte werden zur Ortssuche an den Geocoding-Dienst übermittelt. Das Löschen der App-Daten oder Deinstallieren der App entfernt diese lokalen Daten.</p>
+<p>Einstellungen wie Sprache, Suchfilter und optionale OpenStreetMap-Anmeldedaten werden lokal in den privaten App-Daten auf deinem Gerät gespeichert. Abgerufene Kartendaten werden lokal auf dem Gerät in geografischen Kacheln zwischengespeichert und bei überlappenden Suchen wiederverwendet; es gibt keinen gemeinsamen SunSip-Gebietscache. Lokale werden je Kachel nach sieben Tagen, Spielplätze nach dreißig Tagen und Gebäude sowie Vegetationsdaten nach sechzig Tagen erneuert. Wetterdaten werden ungefähr stündlich aktualisiert. Eine ausdrücklich angeforderte vollständige Aktualisierung lädt die betreffenden Kartendaten erneut. Suchtexte werden zur Ortssuche an den Geocoding-Dienst übermittelt. Das Löschen der App-Daten oder Deinstallieren der App entfernt diese lokalen Daten.</p>
 <p>Für die Anzeige des Mobilfunkverbrauchs liest SunSip den von Android erfassten Downloadverbrauch dieser App für den laufenden Monat aus. Dieser Wert wird nur auf dem Gerät angezeigt und nicht an SunSip oder andere Dienste übermittelt.</p>
 
 <h2>Optionale OpenStreetMap-Anmeldung und Änderungen</h2>
@@ -49,7 +49,7 @@
 <details>
 <summary>English version</summary>
 <h1>Privacy policy for SunSip</h1>
-<p>Last updated: 2 December 2026</p>
+<p>Last updated: 18 December 2026</p>
 <p>SunSip helps you find sunny cafés, bars and other venues nearby. This policy explains what the app processes on your device and what information is sent to third-party services when you use the app.</p>
 
 <h2>Controller and contact</h2>
@@ -64,7 +64,7 @@
   <li><a href="https://open-meteo.com/en/terms">Open-Meteo</a> (weather, elevation data and place suggestions): coordinates are sent for weather and elevation requests. The text you enter is sent to the geocoding service when you search for a place.</li>
   <li><a href="https://photon.komoot.io">Photon (komoot)</a>: Postcode-like search text is sent to Photon for place suggestions. On selection, coordinates are sent to Open-Meteo to resolve the time zone.</li>
   <li><a href="https://aws.amazon.com/privacy/">Amazon Web Services</a> (terrain elevation): elevation tiles covering the venue's surroundings are fetched from Amazon S3 to calculate the nearby terrain horizon.</li>
-  <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> and Overpass servers: SunSip requests map data, venues, buildings and vegetation for the displayed or searched map area. The relevant search area is sent to the Overpass server. When searching for a venue, the entered name and bounds of the visible map area are sent.</li>
+  <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> and Overpass servers: SunSip requests map data, venues, playgrounds, buildings and vegetation for the displayed or searched map area. A regional Overpass instance operated by dresel.systems is selected based on the search area. If it is unavailable or returns no matching data, the request is sent sequentially to the global fallback at maps.mail.ru. The relevant search area and query are sent to the server; providers also receive technical connection data such as your device IP address. Venue searches additionally send the entered name and the visible map bounds.</li>
   <li><a href="https://routing.openstreetmap.de/">OSRM foot routing</a>: when routes are calculated, the origin coordinates and coordinates of selected nearby venues are sent to the routing service.</li>
   <li><a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement">Esri</a> (satellite maps) and OpenStreetMap map tiles: the map tiles needed for the visible area are downloaded when the map is displayed.</li>
   <li><a href="https://ko-fi.com/privacy">Ko-fi</a>: the Ko-fi page is opened only if you tap the support button. Ko-fi's privacy policy applies from then on.</li>
@@ -73,7 +73,7 @@
 <p>SunSip does not operate a server for these features and does not include advertising or analytics SDKs. The services above are used for their respective app features; their providers process connection and request data under their own privacy policies.</p>
 
 <h2>Storage on your device</h2>
-<p>Settings such as language, search filters and optional OpenStreetMap login details are stored locally in the app's private data on your device. Retrieved map, weather and OpenStreetMap data are cached locally to make them faster to access and reduce repeated downloads. Some caches expire automatically (for example, weather after one hour, venues after twelve hours and building data after thirty days). Search terms are sent to the geocoding service when you look up a place. Clearing app data or uninstalling the app removes this local data.</p>
+<p>Settings such as language, search filters and optional OpenStreetMap login details are stored locally in the app's private data on your device. Retrieved map data is cached locally on the device in geographic tiles and reused for overlapping searches; SunSip does not provide a shared area cache. Venue data is refreshed per tile after seven days, playgrounds after thirty days, and buildings and vegetation data after sixty days. Weather data is updated approximately hourly. An explicitly requested full refresh downloads the relevant map data again. Search terms are sent to the geocoding service when you look up a place. Clearing app data or uninstalling the app removes this local data.</p>
 <p>To show mobile data usage, SunSip reads Android's recorded download usage for this app in the current month. The value is displayed only on the device and is not sent to SunSip or other services.</p>
 
 <h2>Optional OpenStreetMap login and edits</h2>
